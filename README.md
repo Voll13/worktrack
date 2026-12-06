@@ -296,6 +296,6 @@ php -S 127.0.0.1:8080
 ---
 
 <div align="center">
-<sub>Designed and built by <b>Yevhen</b>, based on the day-to-day needs of a real delivery crew in Poland.</sub><br>
+<sub>Designed and built by <b>Tim</b>, based on the day-to-day needs of a real delivery crew in Poland.</sub><br>
 <sub>© 2026 Yevhen. All rights reserved. The source code is not licensed for redistribution or reuse.</sub>
 </div>
