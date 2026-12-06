@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170">
+<defs>
+<linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#0b0b0c"/><stop offset="1" stop-color="#1b0e0c"/></linearGradient>
+<linearGradient id="tgc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#37bbfe"/><stop offset="1" stop-color="#007dbb"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#26a5e4" stop-opacity=".45"/><stop offset="1" stop-color="#26a5e4" stop-opacity="0"/></radialGradient>
+<clipPath id="r"><rect width="1200" height="170" rx="22"/></clipPath>
+</defs>
+<style>
+.f{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+.h{font-weight:800;font-size:34px;fill:#fff}.s{font-weight:500;font-size:20px;fill:#b9b4ae}
+.btn{animation:pulse 2.4s ease-in-out infinite;transform-origin:1010px 85px}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.04)}}
+.plane{animation:fly 2.4s ease-in-out infinite}
+@keyframes fly{0%,100%{transform:translate(0,0) rotate(0)}50%{transform:translate(6px,-6px) rotate(-6deg)}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+@keyframes ring{0%{transform:scale(.8);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+.gl{animation:drift 8s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(-60px)}to{transform:translateX(80px)}}
+</style>
+<g clip-path="url(#r)">
+<rect width="1200" height="170" fill="url(#bg)"/>
+<circle class="gl" cx="1000" cy="85" r="230" fill="url(#glow)"/>
+<g transform="translate(70,48)">
+ <circle class="ring" cx="37" cy="37" r="37" fill="none" stroke="#26a5e4" stroke-width="3"/>
+ <circle cx="37" cy="37" r="37" fill="url(#tgc)"/>
+ <path class="plane" d="M17 36 L55 21 C57 20 59 22 58 24 L52 53 C51 56 48 56 46 55 L36 47 L31 52 C30 53 28 53 28 51 L28 44 L48 27 L25 41 L17 38 C15 37 15 36 17 36 Z" fill="#fff"/>
+</g>
+<text class="f h" x="180" y="66">Want a test account or a custom build?</text>
+<text class="f s" x="180" y="102">Тестовый доступ или разработка под себя</text><text class="f s" x="180" y="132">Dostęp testowy lub wersja pod Twoją firmę</text>
+<g class="btn">
+ <rect x="890" y="57" width="240" height="56" rx="28" fill="#26a5e4"/>
+ <text class="f" x="1010" y="93" text-anchor="middle" style="font-weight:800;font-size:24px;fill:#fff">@tt00116</text>
+</g>
+</g>
+<rect x=".5" y=".5" width="1199" height="169" rx="22" fill="none" stroke="#26a5e4" stroke-opacity=".4"/>
+</svg>
